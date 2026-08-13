@@ -1,0 +1,50 @@
+downloads_dir: /mnt/storage/Downloads
+
+safety:
+  min_age_seconds: 30
+  stable_seconds: 2
+  recheck_interval_seconds: 5
+
+ignore_extensions:
+  - crdownload
+  - part
+  - tmp
+  - download
+  - surge
+
+categories:
+  images:
+    folder: .d-images
+    extensions: [jpg, jpeg, png, gif, webp, svg, heic, bmp, ico]
+
+  videos:
+    folder: .d-videos
+    extensions: [mp4, mkv, avi, mov, webm, m4v]
+
+  audio:
+    folder: .d-audio
+    extensions: [mp3, flac, wav, aac, ogg, opus, m4a, wma, aiff]
+
+  archives:
+    folder: .d-archives
+    extensions: [zip, rar, 7z, tar, gz, bz2, xz, tgz]
+
+  documents:
+    folder: .d-documents
+    extensions: [pdf, doc, docx, txt, md, odt, rtf]
+
+  spreadsheets:
+    folder: .d-spreadsheets
+    extensions: [xlsx, xls, csv, ods]
+
+  torrents:
+    folder: .d-torrents
+    extensions: [torrent]
+
+  scripts:
+    folder: .d-scripts
+    extensions: [sh, py, bash, zsh]
+
+  models:
+    folder: .d-3d
+    extensions: [usd, usda, usdc, usdz, fbx, obj, ma, mb]

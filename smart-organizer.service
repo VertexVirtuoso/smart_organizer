@@ -1,0 +1,13 @@
+[Unit]
+Description=Smart Downloads Organizer
+After=default.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /home/charlie/scripts/smart_organizer/cli.py --watch
+WorkingDirectory=/home/charlie/scripts/smart_organizer
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target
